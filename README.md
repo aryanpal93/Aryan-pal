@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**surajbhan93/surajbhan93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**aryan93/aryan93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 
 
-<h1 align="center">Hi 👋, I'm Suraj bhan </h1>
+<h1 align="center">Hi 👋, I'm Aryan pal </h1>
 
 <h3 align="center">
 CTO @ Lokharido | Co-Founder @ Tutvex & Codelura | Backend Engineer | Product Builder | Public Speaker
@@ -41,7 +41,7 @@ src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 ## 🌐 Connect With Me
 
 <!-- <p align="left">
-  <a href="https://www.linkedin.com/in/surajbhan93/" target="_blank">
+  <a href="https://www.linkedin.com/in/aryanpal/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" height="40" />
   </a>
   
@@ -69,7 +69,7 @@ src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
 ## 👨‍💻 About Me
 
-I'm *Krish Shriwastav**, a Backend Engineer, Entrepreneur, and Technology Enthusiast passionate about building products that solve real-world problems.
+I'm *Aryan Pal**, a Backend Engineer, Entrepreneur, and Technology Enthusiast passionate about building products that solve real-world problems.
 
 Currently serving as **CTO & Team Head at Lokharido**, I lead technology initiatives, product development, and engineering teams to build scalable digital solutions. I am also the **Co-Founder of Tutvex and Codelura**, where I work on empowering students and professionals through technology, mentorship, and innovation.
 
