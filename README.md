@@ -34,7 +34,7 @@ src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 - 🏆 AIR 823 – GATE CSE | Hack36 Top 7 Team
 - 👨‍🏫 Mentored 2000+ Students
 - 🌐 25K+ LinkedIn Community
-- 📫 surya93362@gmail.com
+- 📫 aryan93362@gmail.com
 
 <br clear="both"/>
 
